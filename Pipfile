@@ -1,0 +1,23 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+pandas = "*"
+boto3 = "*"
+python-dotenv = "*"
+matplotlib = "*"
+jupyterlab = "*"
+altair = "*"
+jupyterlab-templates = "*"
+itables = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.11"
+python_full_version = "3.11.9"
+
+[scripts]
+export_rmarkdown = "Rscript .export_rmarkdown.R"

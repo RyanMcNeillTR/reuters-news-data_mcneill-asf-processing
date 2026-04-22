@@ -1,0 +1,5 @@
+{
+    "aws_user_profile": "default",
+    "s3_bucket": "reuters-news-data-mcneill-asf-processing",
+    "s3_path": "synced-data"
+}

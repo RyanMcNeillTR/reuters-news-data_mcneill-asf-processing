@@ -1,0 +1,21 @@
+*.vim
+*.pyc
+.env
+.Renviron
+.venv
+.quarto
+.DS_Store
+.ipynb_checkpoints
+
+# analysis/*.ipynb
+# analysis/archive/*.ipynb
+# !analysis/notebook-templates/*.ipynb
+
+scratch/*
+!scratch/.gitkeep
+
+.vscode/
+.Rproj.user
+.Rhistory
+.Rdata
+.httr-oauth
